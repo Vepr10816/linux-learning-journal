@@ -1,0 +1,6 @@
+mkdir
+cd
+touch
+nano
+ls -l
+pwd
